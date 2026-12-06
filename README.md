@@ -1,6 +1,6 @@
 # MedFlow AI - Medicine Supply Intelligence Platform
 
-Website Link: https://parvanamohan.github.io/MediFlow/
+Website Link: https://parvanamohan.github.io/MedFlow/
 
 ## Project Overview
 
