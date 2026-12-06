@@ -75,7 +75,6 @@ MediFlow/
 │   ├── one.png
 │   ├── two.png
 │   ├── three.png
-│   └── placeholder.txt
 │
 ├── index.html     (page structure)
 ├── styles.css     (themes and responsive layout)
