@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="MedFlow predicts medicine shortages, flags expiry waste, and recommends stock redistribution and procurement across healthcare facilities.">
+  <title>MedFlow — Medicine Supply Intelligence</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314b8a6'/%3E%3Cpath d='M16 7v18M7 16h18' stroke='white' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <div class="brand">
+      <svg viewBox="0 0 32 32" width="38" height="38" role="img" aria-label="MedFlow logo">
+        <rect width="32" height="32" rx="9" fill="currentColor" class="logo-bg"/>
+        <path d="M16 7v18M7 16h18" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+      <div>
+        <h1>MedFlow </h1>
+        <p>Predict shortages. Rescue expiring stock. Redistribute and procure smartly.</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <span class="chip" id="asof">Loading…</span>
+      <button id="theme" class="btn btn-ghost" type="button" aria-pressed="false">Light mode</button>
+    </div>
+  </header>
+
+  <section class="controls" aria-labelledby="ctl-h">
+    <h2 id="ctl-h">What-if simulator</h2>
+    <div class="ctl">
+      <label for="surge">Demand surge <output id="surge-out" for="surge">0%</output></label>
+      <input id="surge" type="range" min="0" max="60" step="5" value="0">
+    </div>
+    <div class="ctl">
+      <label for="delay">Supplier delay <output id="delay-out" for="delay">0 days</output></label>
+      <input id="delay" type="range" min="0" max="10" step="1" value="0">
+    </div>
+    <div class="ctl">
+      <label for="maxkm">Max transfer distance <output id="maxkm-out" for="maxkm">80 km</output></label>
+      <input id="maxkm" type="range" min="10" max="150" step="5" value="80">
+    </div>
+    <button id="reset" class="btn" type="button">Reset baseline</button>
+  </section>
+
+  <nav id="tabs" class="tabs" role="tablist" aria-label="Platform views"></nav>
+
+  <main id="main">
+    <noscript><p class="card">This dashboard needs JavaScript enabled.</p></noscript>
+    <section id="panel-overview" class="panel" role="tabpanel" aria-labelledby="tab-overview" tabindex="-1"></section>
+    <section id="panel-risk" class="panel" role="tabpanel" aria-labelledby="tab-risk" tabindex="-1" hidden></section>
+    <section id="panel-expiry" class="panel" role="tabpanel" aria-labelledby="tab-expiry" tabindex="-1" hidden></section>
+    <section id="panel-transfers" class="panel" role="tabpanel" aria-labelledby="tab-transfers" tabindex="-1" hidden></section>
+    <section id="panel-procurement" class="panel" role="tabpanel" aria-labelledby="tab-procurement" tabindex="-1" hidden></section>
+    <section id="panel-analyst" class="panel" role="tabpanel" aria-labelledby="tab-analyst" tabindex="-1" hidden></section>
+  </main>
+
+  <footer class="foot">
+    <p>Simulated data only. The engine is explainable (statistical forecasting + optimisation rules). Transfers are <strong>proposals</strong> for authorized personnel; no physical action is taken.
+      <a href="tests.html">Run self-checks</a></p>
+  </footer>
+
+  <div id="live" class="sr-only" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="engine.js"></script>
+  <script src="ui.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
