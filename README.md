@@ -1,14 +1,14 @@
-# MedFlow AI - Medicine Supply Intelligence Platform
+# MedFlow - Medicine Supply Intelligence Platform
 
 Website Link: https://parvanamohan.github.io/MedFlow/
 
 ## Project Overview
 
-MedFlow AI is a web-based medicine supply intelligence platform designed to help healthcare facilities prevent medicine shortages before they happen.
+MedFlow is a web-based medicine supply intelligence platform designed to help healthcare facilities prevent medicine shortages before they happen.
 
 In many healthcare systems, a patient may need an essential medicine that the pharmacy has run out of, while a nearby facility holds the same medicine unused until it expires. The medicine exists, but it is not visible, predicted or allocated efficiently.
 
-MedFlow AI uses digital inventory records, historical consumption data, expiry information and simulated supply chain data to predict shortages, identify surplus stock, and recommend safe stock transfers between facilities. All transfers are proposals for authorized personnel to approve; no physical action is taken.
+MedFlow uses digital inventory records, historical consumption data, expiry information and simulated supply chain data to predict shortages, identify surplus stock, and recommend safe stock transfers between facilities. All transfers are proposals for authorized personnel to approve; no physical action is taken.
 
 ## Screenshots
 ![Command Center](Screenshots/one.png)     
@@ -134,7 +134,7 @@ Key calculations:
 
 ## Example Workflow
 
-1. Open the MedFlow AI website.
+1. Open the MedFlow website.
 2. In the Command Center, read the heatmap and the featured case.
 3. See that Facility A is critical for Medicine X.
 4. Open the Redistribution tab and review the proposed transfer from Facility B.
@@ -147,7 +147,7 @@ Key calculations:
 
 ## Sustainability and Social Impact
 
-MedFlow AI supports better use of healthcare resources and reduces avoidable medicine wastage.
+MedFlow supports better use of healthcare resources and reduces avoidable medicine wastage.
 
 The project is related to the following Sustainable Development Goals:
 
@@ -177,7 +177,7 @@ The platform includes an in-browser test suite. Open `tests.html` to run 24 auto
 
 ## Methodology
 
-MedFlow AI is a hackathon prototype built on simulated, deterministic data. The forecasting and recommendation logic is explainable statistics and optimisation rules rather than a black-box model, so every recommendation can be traced to its numbers.
+MedFlow is a hackathon prototype built on simulated, deterministic data. The forecasting and recommendation logic is explainable statistics and optimisation rules rather than a black-box model, so every recommendation can be traced to its numbers.
 
 The facilities, medicines, stock levels, distances and costs are simulated for demonstration. The platform should not be treated as a certified clinical or procurement system.
 
@@ -194,10 +194,10 @@ The facilities, medicines, stock levels, distances and costs are simulated for d
 
 ## Disclaimer
 
-MedFlow AI is a prototype developed for a hackathon and for educational purposes. It uses simulated data, and its recommendations are decision support only. Any real deployment would need validated data, system integration and approval by authorized healthcare personnel.
+MedFlow is a prototype developed for a hackathon and for educational purposes. It uses simulated data, and its recommendations are decision support only. Any real deployment would need validated data, system integration and approval by authorized healthcare personnel.
 
 ## Project Purpose
 
-The main objective of MedFlow AI is to make medicine supply visibility simple and actionable.
+The main objective of MedFlow is to make medicine supply visibility simple and actionable.
 
 By predicting shortages, rescuing expiring stock and recommending safe redistribution, the project shows how a basic web application can help healthcare facilities prevent shortages instead of reacting after stock runs out.
